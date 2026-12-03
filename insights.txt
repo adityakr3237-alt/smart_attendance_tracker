@@ -1,0 +1,17 @@
+=== SMART ATTENDANCE TRACKER: DATA INSIGHTS ===
+Records Loaded: 59 | Cleaned Records: 56
+Class Mean Attendance: 71.43%
+Class Median Attendance: 71.43%
+Standard Deviation: 17.5%
+
+--- Subject-Wise Attendance ---
+  * Engineering Physics: 78.26%
+  * Linear Algebra: 68.75%
+  * Python: 64.71%
+
+--- Defaulters (< 75% Attendance) ---
+  * 2026CSE01 (Aarav Sharma): 42.86%
+  * 2026CSE02 (Diya Verma): 71.43%
+  * 2026CSE03 (Rohan Gupta): 71.43%
+  * 2026CSE04 (Ananya Singh): 57.14%
+  * 2026CSE06 (Sneha Nair): 57.14%
