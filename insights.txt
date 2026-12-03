@@ -1,0 +1,13 @@
+=== SMART ATTENDANCE TRACKER: DATA INSIGHTS ===
+Records Loaded: 60 | Cleaned Records: 60
+Class Mean Attendance: 91.67%
+Class Median Attendance: 100.0%
+Standard Deviation: 14.43%
+
+--- Subject-Wise Attendance ---
+  * Engineering Physics: 95.0%
+  * Linear Algebra: 100.0%
+  * Python: 80.0%
+
+--- Defaulters (< 75% Attendance) ---
+  * 2026CSE01 (Arsh Chugh): 66.67%
